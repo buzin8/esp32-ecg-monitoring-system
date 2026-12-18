@@ -1,0 +1,11 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.bin
